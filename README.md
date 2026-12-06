@@ -1,6 +1,6 @@
 # Levent Şane
 
-**AI & Cloud Systems Architect · CTO @ LEMULOR Teknoloji · Founder of YZH – Yapay Zekâ Hizmetleri**
+**AI & Infrastructure Architect · CTO @ LEMULOR Teknoloji · Founder of YZH – Yapay Zekâ Hizmetleri**
 Istanbul · [leventsane.com](https://www.leventsane.com)
 
 > *“Zaman bunun için var; her an bir iz taşıyor ve sadece canlı olan iz bırakabilir.”*  
@@ -14,11 +14,11 @@ I design and run end-to-end AI systems: autonomous agents, automation architectu
 ## Work Experience
 
 **August 2026 – Present**  
-**LEMULOR Teknoloji A.Ş.** · *CTO · AI & Cloud Systems Architect*  
+**LEMULOR Teknoloji A.Ş.** · *CTO · AI & Infrastructure Architect*  
 Technical leadership of the technology group: digital infrastructure for the AI solutions, commercial drone operations, energy and corporate services business lines - Architecture and security/KVKK (Turkish data protection law) compliant infrastructure of the drone pilot network platform (Dronestaf Network) - Corporate web, brand identity and AI-assisted game and simulation design - Server, container and security operations
 
 **2024 – 2026**  
-**YZH – Yapay Zekâ Hizmetleri** · *Founder · AI & Cloud Systems Architect*  
+**YZH – Yapay Zekâ Hizmetleri** · *Founder · AI & Infrastructure Architect*  
 Fullstack web and app development (React, Node.js, PostgreSQL) - Enterprise AI systems and automation infrastructure - AI agents and workflow automation - Digital avatars that talk by voice and video - AI search visibility (SEO/GEO) - AI-ready apps, SaaS, MVP and web services - AI-assisted game and simulation design - Server, container and security architecture
 
 **2020 - 2022**  
