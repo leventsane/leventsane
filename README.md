@@ -11,6 +11,8 @@ Coding since 1989 · network & information security since 1998 · holographic im
 
 I design and run end-to-end AI systems: autonomous agents, automation architecture, voice & video digital avatars, AI search visibility (GEO / AEO / SEO), and the web, mobile and infrastructure layers underneath them, from the server to the interface.
 
+Focus: Artificial and Synthetic Intelligence · AI agents and MCP orchestration · Server and infrastructure architecture · Information security and DevSecOps · KVKK-compliant infrastructure
+
 ## Work Experience
 
 **August 2026 – Present**  
